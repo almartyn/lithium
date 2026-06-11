@@ -1,0 +1,16 @@
+.container {
+  width: 100%;
+  max-width: 1440px;
+  padding: 0 78px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+@media (max-width: 767px) {
+  .container {
+    padding: 0 15px;
+  }
+}

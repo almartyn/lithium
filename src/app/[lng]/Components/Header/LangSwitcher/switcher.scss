@@ -1,0 +1,47 @@
+.lang-switcher {
+  position: relative;
+
+  .lang {
+    color: #0ff;
+    font-family: var(--font-manrope);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%; /* 24px */
+    text-transform: uppercase;
+    cursor: pointer;
+    &:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 767px) {
+      color: #227dff;
+    }
+  }
+  .other-langs {
+    position: absolute;
+    top: 100%;
+    left: -9px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 10px;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    color: #2e6586;
+    font-family: var(--font-manrope);
+    text-transform: uppercase;
+    justify-content: center;
+    align-items: center;
+    background-color: #bffeff;
+    padding: 10px;
+    border-radius: 0 0 4px 4px;
+    z-index: 3;
+  }
+}
+
+@media (max-width: 767px) {
+  .lang {
+    color: #227dff;
+  }
+}
